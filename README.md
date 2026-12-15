@@ -24,7 +24,7 @@ Spoofer is a dual-component application featuring a Python client script for cap
 
 1.  Clone the repository:
     ```bash
-    git clone [https://github.com/RohitSingh-04/Spoofer](https://github.com/RohitSingh-04/Spoofer)
+    git clone [https://github.com/Rohiyaa/Spoofer](https://github.com/Rohiyaa/Spoofer)
     cd Spoofer
     ```
 2.  Install the required dependencies (you may want to use a virtual environment):
